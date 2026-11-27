@@ -6,7 +6,7 @@
 // All facts verified against actual releases on 27 Nov 2026:
 //  - Markets: DAX +2.08% to 25,215.52; FTSE +1.75% to 10,609.30;
 //    Nikkei +0.86% to 57,499.16; Hang Seng +1.19% to 22,226.88;
-//    Brent $94.97 (+0.4%); US markets closed for Thanksgiving. (AP / Reuters)
+//    Brent $96.57 (+2.1%); US markets closed for Thanksgiving. (AP / Reuters)
 //  - Kim Jong Un: KCNA reported Thu 26 Nov — tactical nuclear weapons to
 //    deploy across domains; nuclear status "irreversible". (CNN / KCNA)
 //  - UK net migration 77,000, year to June 2026, lowest since 1997 outside
@@ -252,7 +252,7 @@ function main() {
   // Markets strip
   rect(0, 112, W, 68, DARKRED);
   drawText(28, 124, 'DAX 25,215.52 +2.08%    FTSE 10,609.30 +1.75%    NIKKEI 57,499.16 +0.86%', 2, WHITE);
-  drawText(28, 150, 'HANG SENG 22,226.88 +1.19%    BRENT $94.97 +0.4%    WALL ST CLOSED: THANKSGIVING', 2, WHITE);
+  drawText(28, 150, 'HANG SENG 22,226.88 +1.19%    BRENT $96.57 +2.1%    WALL ST CLOSED: THANKSGIVING', 2, WHITE);
 
   // Lead story: Kim
   const lx = 24;
@@ -300,7 +300,7 @@ function main() {
       { k: 'GAZA', c: DARKRED, h: 'STRIKES KILL HAMAS DEPUTY MINISTER', b: 'Khaled Abu Nada and his wife killed in Deir al-Balah; at least 8 dead on a third night of strikes despite the ceasefire.' },
     ],
     [
-      { k: 'BANGKOK', c: GOLD, h: 'REFINERY BLAST INJURES SEVEN', b: "Explosion and fire at Bangchak's Phra Khanong plant; four critically hurt, residents told to stay away." },
+      { k: 'BANGKOK', c: GOLD, h: 'REFINERY BLAST INJURES NINE', b: "Explosion and fire at Bangchak's Phra Khanong plant; three critically hurt, residents told to stay away." },
       { k: 'NFL', c: NAVY, h: 'BEARS, EAGLES WIN THANKSGIVING THRILLERS', b: 'Chicago edges Detroit 39-35; Philadelphia rallies past Dallas 39-38.' },
     ],
   ];
